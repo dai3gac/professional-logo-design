@@ -78,7 +78,10 @@ When web access is available, the AI can use accessible website content as desig
 
 **Not simply to generate more logos, but to improve the reasoning, craftsmanship, and critical judgment behind each design.**
 
-If you find this skill useful, consider starring the repository and following the creator for future projects and updates.
+## Support This Project
+
+If you find this skill useful, consider giving this repository a ⭐ Star.
+Follow the creator on [X](https://x.com/afqcho) for future projects and updates.
 
 ## License
 
